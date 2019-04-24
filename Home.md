@@ -1,0 +1,8 @@
+# Welcome to the isoux/linux-0.01 wiki!
+
+## linux-0.01 On Ubuntu 18.04 with GCC-7.3 
+
+This revised version of the first Linux kernel is now available on machines with Ubuntu 18.04 64 and 32 bit versions for compiling it and running it in both default emulators on Ubuntu: QEMU ver. 2.11.1 and Bochs ver 2.6.
+
+Enjoy work and improvement:
+[https://github.com/isoux/linux-0.01](https://github.com/isoux/linux-0.01)
